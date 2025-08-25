@@ -1,17 +1,22 @@
 import math 
+
 # Hardcoded coefficients 
 a = 1 
 b = -5 
 c = 6 
+
 # Calculate discriminant 
 D = b**2 - 4*a*c 
+
 # Compute roots 
 if D > 0: 
-x1 = (-b + math.sqrt(D)) / (2*a) 
-x2 = (-b - math.sqrt(D)) / (2*a) 
-print(f"Two real roots: {x1}, {x2}") 
+    x1 = (-b + math.sqrt(D)) / (2*a) 
+    x2 = (-b - math.sqrt(D)) / (2*a) 
+    print(f"Two real roots: {x1}, {x2}") 
+
 elif D == 0: 
-x = -b / (2*a) 
-print(f"One real root: {x}") 
+    x = -b / (2*a) 
+    print(f"One real root: {x}") 
+
 else: 
-print("No real roots")
+    print("No real roots")
